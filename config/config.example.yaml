@@ -1,0 +1,5 @@
+database:
+  connection: data.db
+  loglevel: "INFO"
+
+loglevel: "INFO"

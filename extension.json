@@ -1,0 +1,26 @@
+{
+  "vendor": "PJNube",
+  "name": "myextension",
+  "profile": "BE",
+  "version": "0.0.1",
+  "description": "Example BE Extension",
+  "dependencies": {
+    "sysVersion": "12",
+    "platform": {
+      "be": {
+        "version": ">=0.0.1"
+      }
+    },
+    "extension": {}
+  },
+  "subjects": {
+    "*.api.histories.>": ["sub"]
+  },
+  "resources": [
+    {
+      "id": "example-reads",
+      "description": "example Reads",
+      "items": ["get.api.example.>"]
+    }
+  ]
+}
